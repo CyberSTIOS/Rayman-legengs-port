@@ -16,9 +16,11 @@ targets:
     type: application
     platform: iOS
     sources:
-      - path: RaymanPort
+      - path: Sources
+      - path: Assets
+        buildPhase: resources
         excludes:
-          - "**/*.md"
+          - "^1$"
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.local.raymanport.app
